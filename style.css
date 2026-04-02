@@ -1,0 +1,70 @@
+/* 1. fonts*/
+@font-face {
+    font-family: 'Roboto';
+    src: url('./fonts/Roboto.Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 50px 0;
+}
+
+.main-title {
+    text-align: center;
+    font-family: 'MyCustomFont', sans-serif;
+    margin-bottom: 40px;
+}
+
+/* container for cards*/
+.container {
+    display: flex;
+    justify-content: center; /* Рівномірні відступи між картками */
+    flex-wrap: wrap; /* Щоб картки переносились на мобільних */
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+/* 2. card */
+.card {
+    background: #fff;
+    width: 20px; 
+    min-width: 250px; 
+    flex-basis: 30%;
+    padding: 14px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s; 
+    box-sizing: border-box;
+}
+
+/* 4. style for img*/
+.card-img img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+
+.card-title {
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.card-desc {
+    color: #666;
+    font-size: 14px;
+}
+
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px); /* Картка трохи піднімається */
+}
